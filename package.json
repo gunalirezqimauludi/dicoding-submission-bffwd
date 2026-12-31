@@ -4,39 +4,42 @@
   "description": "Food and recipe inspiration",
   "main": "app.js",
   "scripts": {
-    "start-dev": "webpack-dev-server --config webpack.dev.js --open",
+    "start-dev": "webpack serve --config webpack.dev.js --open",
     "build": "webpack --config webpack.prod.js"
   },
   "author": "Gunali Rezqi Mauludi",
   "license": "ISC",
   "devDependencies": {
-    "@babel/core": "^7.8.7",
-    "@babel/preset-env": "^7.8.7",
-    "autoprefixer": "^9.7.6",
-    "babel-loader": "^8.0.6",
-    "css-loader": "^3.5.3",
-    "exports-loader": "^0.7.0",
-    "font-awesome-loader": "^1.0.2",
-    "html-loader": "^0.5.5",
-    "html-webpack-plugin": "^4.3.0",
-    "node-sass": "^4.0.0",
-    "postcss-loader": "^3.0.0",
-    "sass-loader": "^8.0.2",
-    "style-loader": "^1.2.1",
-    "webpack": "^4.42.0",
-    "webpack-cli": "^3.3.11",
-    "webpack-dev-server": "^4.11.1",
-    "webpack-merge": "^4.2.2"
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "autoprefixer": "^10.7.1",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "html-minifier": "^5.8.4",
+    "postcss": "^8.5.35",
+    "postcss-loader": "^8.2.2",
+    "sass": "^1.109.0",
+    "sass-loader": "^17.2.0",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.114.5",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.5.0",
+    "webpack-merge": "^6.0.1"
   },
   "dependencies": {
-    "aos": "^3.0.0-beta.6",
-    "bootstrap": "^4.4.1",
-    "file-loader": "^6.0.0",
+    "aos": "^2.3.4",
+    "bootstrap": "^4.6.2",
     "font-awesome": "^4.7.0",
-    "image-webpack-loader": "^6.0.0",
-    "jquery": "^3.5.1",
+    "jquery": "3.7.1",
     "popper.js": "^1.16.1",
-    "regenerator-runtime": "^0.13.5",
-    "url-loader": "^4.1.0"
+    "regenerator-runtime": "^0.14.1"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
   }
 }
